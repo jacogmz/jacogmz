@@ -1,11 +1,15 @@
-![JACOGMZ · Daniel Jaco, diseñador gráfico e ilustrador digital de El Salvador](./portada-jacogmz.png)
+<p align="center"><img src="./firma-visual.svg" width="100%" alt="Daniel Jaco. Diseño gráfico e ilustración digital."></p>
 
-## ¡Qué ondas! Soy Daniel Jaco 👋
+<h2 align="center">Diseñador gráfico de El Salvador</h2>
+<p align="center">JACOGMZ &nbsp;·&nbsp; <a href="https://www.twitch.tv/jacogmz">Twitch ↗</a></p>
 
-Soy diseñador gráfico de El Salvador. Me gusta darle personalidad a lo que dibujo. En mis redes me vas a reconocer por el personaje de gorra, que cambia de expresión según lo que esté pasando en el stream.
+### Sobre mí
 
-### Identidad visual de mi canal
+Soy Daniel Jaco, diseñador gráfico e ilustrador digital salvadoreño. Firmo mi trabajo como **JACOGMZ**.
 
-![Diseño del canal JACOGMZ con mi personaje ilustrado, pantalla de stream y paneles personalizados](./identidad-del-canal.png)
+### Mi trabajo
 
-El morado y el amarillo conectan las piezas del canal. En la pantalla de pausa, el personaje comparte espacio con el nombre JACOGMZ. En los paneles, cambia de gesto para presentarme, explicar las reglas o agradecer el apoyo.
+| Área | Qué diseño |
+| :--- | :--- |
+| Identidad visual | Logotipos y piezas gráficas que comparten una misma identidad. |
+| Ilustración digital | Personajes, avatares y variaciones de expresión. |
